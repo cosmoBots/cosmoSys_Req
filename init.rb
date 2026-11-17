@@ -4,11 +4,11 @@ Redmine::Plugin.register :cosmosys_req do
   name 'cosmoSys Requirements'
   author 'cosmoBots.eu'
   description 'Requirements domain extension for cosmoSys.'
-  version '0.3.7-dirty'
+  version '0.3.7'
   url 'https://github.com/cosmoBots/cosmoSys_Req'
   author_url 'https://cosmobots.eu'
 
-  requires_redmine_plugin :cosmosys, version_or_higher: '0.2.8'
+  requires_redmine_plugin :cosmosys, version_or_higher: '0.2.11'
 end
 
 require_dependency 'issue'

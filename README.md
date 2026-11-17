@@ -4,7 +4,11 @@
 > supported Redmine/cosmoSys versions and documented configurations. Optional
 > experimental extensions do not share this production status.
 
-Version **0.3.7-dirty** (development).
+Version **0.3.7**.
+
+New Requirements projects disable time tracking, calendars, news, forums,
+Gantt and files by default. You can enable them explicitly; existing projects
+retain their module choices.
 
 
 Requirements-domain extension for [cosmoSys](https://github.com/cosmoBots/cosmoSys),
@@ -64,7 +68,7 @@ cosmoSys-Req requires the [cosmoSys](https://github.com/cosmoBots/cosmoSys)
 plugin. Both are licensed under GPLv3 by cosmoBots.eu.
 
 It is developed and validated against **Redmine 7.0.1** (Rails 8). It declares
-`requires_redmine_plugin :cosmosys, version_or_higher: '0.2.8'`, so Redmine
+`requires_redmine_plugin :cosmosys, version_or_higher: '0.2.11'`, so Redmine
 refuses to start it unless the installed `cosmosys` version satisfies that
 constraint. Earlier Redmine major versions are not supported.
 
